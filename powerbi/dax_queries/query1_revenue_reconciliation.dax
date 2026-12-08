@@ -1,0 +1,1 @@
+EVALUATE ROW("Monthly revenue sum", SUMX(SUMMARIZECOLUMNS(Month_Table[year_month], "R", [Total Revenue]), [R]), "Total revenue", [Total Revenue])

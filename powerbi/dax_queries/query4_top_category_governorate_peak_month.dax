@@ -1,0 +1,6 @@
+EVALUATE
+UNION(
+ROW("Metric", "Top Category Revenue", "Value", MAXX(TOPN(1, SUMMARIZE(dim_category, dim_category[category_name], "Rev", CALCULATE(SUM(fact_sales[revenue_egp]))), [Rev], DESC), [Rev])),
+ROW("Metric", "Top Governorate Revenue", "Value", MAXX(TOPN(1, SUMMARIZE(dim_region, dim_region[governorate], "Rev", CALCULATE(SUM(fact_sales[revenue_egp]))), [Rev], DESC), [Rev])),
+ROW("Metric", "Peak Month Revenue", "Value", MAXX(TOPN(1, SUMMARIZE(dim_date, dim_date[month_start], "Rev", CALCULATE(SUM(fact_sales[revenue_egp]))), [Rev], DESC), [Rev]))
+)

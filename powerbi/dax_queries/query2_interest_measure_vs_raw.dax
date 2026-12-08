@@ -1,0 +1,1 @@
+EVALUATE CALCULATETABLE(ROW("Avg Interest measure", [Avg Interest Index], "Raw fact average", AVERAGE(fact_consumer_interest[interest_index])), TREATAS({"2024-01"}, Month_Table[year_month]), TREATAS({"Protein"}, dim_category[category_name]))

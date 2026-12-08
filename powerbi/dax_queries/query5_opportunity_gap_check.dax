@@ -1,0 +1,8 @@
+EVALUATE
+SUMMARIZECOLUMNS (
+    dim_category[category_name],
+    "Interest", [Interest Share %],
+    "Revenue", [Revenue Share %],
+    "Gap", [Opportunity Gap],
+    "Check", [Interest Share %] - [Revenue Share %]
+)

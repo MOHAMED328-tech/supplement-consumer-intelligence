@@ -1,0 +1,5 @@
+Protein Revenue Share % =
+DIVIDE(
+    CALCULATE([Total Revenue], dim_category[category_name] = "Protein"),
+    CALCULATE([Total Revenue], ALL(dim_category))
+)
